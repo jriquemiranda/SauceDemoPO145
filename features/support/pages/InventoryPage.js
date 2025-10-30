@@ -4,11 +4,13 @@ export default class InventoryPage {
         this.title = 'span.title'
     }
 
-    async verificarPaginaInventario(){
-        await this.page.waitForSelector(this.title)
+    async verificarPagina(url, titulo_secao){
+        await this.page.waitForLoadState('networkidle')
+        const urlAtual = await this.page.url()
         const tituloSecao = await this.page.textContent(this.title)
-        if(!tituloSecao.includes('Products')){
-            throw new Error('Login falhou: página de invetário não encontrada.')
+        
+        if(!tituloSecao.includes(titulo_secao) || !urlAtual.includes(url)){
+            throw new Error('Login falhou: página esperada não encontrada.')
         }
     }
 }

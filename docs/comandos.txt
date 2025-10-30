@@ -1,0 +1,4 @@
+Comando para rodar pelo Cucumber
+    npm run test:bdd
+
+npm run report

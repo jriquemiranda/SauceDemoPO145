@@ -1,0 +1,139 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-no-saucedemo;login-com-sucesso",
+        "keyword": "Esquema do Cenario",
+        "line": 19,
+        "name": "Login com sucesso",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 13,
+            "name": "que estou na pagina de login",
+            "match": {
+              "location": "file:\\C:\\Iterasys\\SauceDemoPO145\\features\\support\\steps\\login.steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 693091100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Quando ",
+            "line": 14,
+            "name": "preencho o \"standard_user\" e \"secret_sauce\"",
+            "match": {
+              "location": "file:\\C:\\Iterasys\\SauceDemoPO145\\features\\support\\steps\\login.steps.js:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 76806000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "E ",
+            "line": 15,
+            "name": "clico no login",
+            "match": {
+              "location": "file:\\C:\\Iterasys\\SauceDemoPO145\\features\\support\\steps\\login.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 95124499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entao ",
+            "line": 16,
+            "name": "vou para a pagina \"inventory\" e vejo \"Products\"",
+            "match": {
+              "location": "file:\\C:\\Iterasys\\SauceDemoPO145\\features\\support\\steps\\login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1545745899
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-no-saucedemo;login-com-sucesso",
+        "keyword": "Esquema do Cenario",
+        "line": 20,
+        "name": "Login com sucesso",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 13,
+            "name": "que estou na pagina de login",
+            "match": {
+              "location": "file:\\C:\\Iterasys\\SauceDemoPO145\\features\\support\\steps\\login.steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 64953700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Quando ",
+            "line": 14,
+            "name": "preencho o \"visual_user\" e \"secret_sauce\"",
+            "match": {
+              "location": "file:\\C:\\Iterasys\\SauceDemoPO145\\features\\support\\steps\\login.steps.js:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 59050400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "E ",
+            "line": 15,
+            "name": "clico no login",
+            "match": {
+              "location": "file:\\C:\\Iterasys\\SauceDemoPO145\\features\\support\\steps\\login.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 79022699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entao ",
+            "line": 16,
+            "name": "vou para a pagina \"inventory\" e vejo \"Products\"",
+            "match": {
+              "location": "file:\\C:\\Iterasys\\SauceDemoPO145\\features\\support\\steps\\login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 493905299
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-no-saucedemo",
+    "line": 2,
+    "keyword": "Funcionalidade",
+    "name": "Login no SauceDemo",
+    "tags": [],
+    "uri": "features\\login.feature"
+  }
+]

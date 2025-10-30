@@ -6,15 +6,21 @@
     "doc": "docs"
   },
   "scripts": {
-    "test:bdd": "cucumber-js --require features/support/**/*.js"
+    "test:bdd": "cucumber-js --require features/support/**/*.js --format json:reports/cucumber-report.json",
+    "report": "node generate-report.js",
+    "test:bddx": "cucumber-js --require features/support/**/*.js --exit"
   },
   "keywords": [],
   "author": "Henrique Miranda",
   "license": "ISC",
   "description": "",
+  "type": "module",
   "dependencies": {
     "@cucumber/cucumber": "^12.2.0",
     "@playwright/test": "^1.56.1",
     "playwright": "^1.56.1"
+  },
+  "devDependencies": {
+    "cucumber-html-reporter": "^7.2.0"
   }
 }

@@ -1,0 +1,14 @@
+Testes Mobile
+
+O que é mobile?
+- celular (foco é celular Android)
+- tablets
+- smartwears: relógios, pulseiras
+- smartTVs
+- Centrais multimidias de automóveis
+- multimidias de eletrodomésticos
+
+Tipos de aplicativos:
+- Utilizar um browser instalado no celular para acessar um site
+- Um site que finge ser um aplicativo: WebDav
+- Aplicativo nativo (aplicativo especifico para um SO)
